@@ -1,0 +1,42 @@
+{
+  "schema": "2.0",
+  "encrypted": true,
+  "genre": "radio",
+  "total": 8,
+  "data": [
+    {
+      "NAMAE": "YVZZUV9NUFNbVhBnXkxXURJ0Q11QGX94",
+      "LINK": "WkFEREIDFhpRVEJbXRdcRVtWWFtCTUobUVoeQVoDAQcFBx9YWE9cG19FAxsK"
+    },
+    {
+      "NAMAE": "06us1a+O2Kuj1K+m0Keg1KyO0aqz2Kan06uq1a+E2Kut1K6C0KejFXR4EA0IFww=",
+      "LINK": "WkFEREIDFhpBBAQaXEBLVFZcX0dFS1xUXxtTW1wWAwQCBQYAHgIXWEIG"
+    },
+    {
+      "NAMAE": "YFRUXV4ZevaGFfSk95hX",
+      "LINK": "WkFEREIDFhpRVEJbXRdcRVtWWFtCTUobUVoeQVoDAQcFBx9YWE9cG19FAxsK"
+    },
+    {
+      "NAMAE": "dHgQDQEXABXSjLHUiZzZjYIVAQQFFwsAEn9RWVRKGWdTUVlb",
+      "LINK": "WkFEREIDFhpAVFRdXggNG0JZUUBZVldSHFtVQB4OCAcCGgtHRUtcVF8bXUQC"
+    },
+    {
+      "NAMAE": "eWdyFGNYXVxd",
+      "LINK": "WkFEREIDFhpAVFRdXggXWlpYWRlVXEpcVVseV15UFg0CDQYbCg=="
+    },
+    {
+      "NAMAE": "elReW1gZelpfWEVaWE1AFWBUVF1e",
+      "LINK": "WkFEREIDFhpaVB1aXlAUVl1YXUFfUE1MH0dRUFhWF0dTUVlbUkxVQRxTXRtCTUtQU1g="
+    },
+    {
+      "NAMAE": "cVxETRFrWFFbWhByfBkABRwHBQ==",
+      "LINK": "WkFEREIDFhpfUFRdUBdWW1NcQhpeV1wPCgcABB4IFg4="
+    },
+    {
+      "NAMAE": "dFRSQV1WTEYSBAAHEX90",
+      "LINK": "WkFEREIDFhpUVFJBXVZMRhxBWFVYVVhbVkZERlRYVFxcUh5aVE0WU1NXRVheTEobX0UD"
+    }
+  ],
+  "lastSync": "2026-06-27T21:28:33.191Z",
+  "note": "Radio streaming database"
+}
