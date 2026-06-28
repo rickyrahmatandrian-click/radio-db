@@ -2,7 +2,7 @@
   "schema": "2.0",
   "encrypted": true,
   "genre": "radio",
-  "total": 8,
+  "total": 11,
   "data": [
     {
       "NAMAE": "YVZZUV9NUFNbVhBnXkxXURJ0Q11QGX94",
@@ -35,8 +35,20 @@
     {
       "NAMAE": "dFRSQV1WTEYSBAAHEX90",
       "LINK": "WkFEREIDFhpUVFJBXVZMRhxBWFVYVVhbVkZERlRYVFxcUh5aVE0WU1NXRVheTEobX0UD"
+    },
+    {
+      "NAMAE": "eFxeVV8ZbUdTU1ZdUhlrVFZcXxR3dBkEAgYeBRHfjLvXuKfQi53QtajQiYvXq5Q=",
+      "LINK": "WkFEREIDFhpeXURAQRRRQhxERFJcF1pbHVlZQlQWCAMEDB8CBVIXWEIG"
+    },
+    {
+      "NAMAE": "YV1RWlVWV1ISeVlAVEtYQUdHVRRQV10Vc0dEFGNYXVxdFXZ5EQAOGwcV1YWA3YGp1KO33LiD3IyN06KZO3NQW1NbHBRyUVBbUw==",
+      "LINK": "WkFEREIDFhpeXURAQRdIXFxSRF1fXhdTXxpcXUdcFgcCBwMMHg8NXhxYQAc="
+    },
+    {
+      "NAMAE": "dkxeVVxQWhV0eBDSr5rcj7bcr4fVgKnQi4rWppw=",
+      "LINK": "WkFEREIDFhpeXURAQRdIXFxSRF1fXhdTXxpcXUdcFgQEDQkbBw1SG19FAw=="
     }
   ],
-  "lastSync": "2026-06-27T21:38:35.712Z",
+  "lastSync": "2026-06-28T13:55:14.818Z",
   "note": "Radio streaming"
 }
